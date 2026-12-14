@@ -13,7 +13,7 @@ jobs:
       contents: write
     steps:
       - name: Update badges in README
-        uses: pemtajo/badge-readme@main
+        uses: Joibel/badge-readme@fix-badge-size
         with:
           COMMIT_MESSAGE: "Badges updated" # optional
           CREDLY_USER: tanguy-frageul # optional, but default will use the same from github
